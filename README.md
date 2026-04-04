@@ -27,7 +27,7 @@
 
 👩‍💻 President @ InnovateX Tech Club  
 
-🚀 Intern @ PraNaga Solutions | INDOBOX  
+🚀 Intern @ PraNaga Private Limited | INDOBOX  
 
 
 <br>
@@ -49,27 +49,27 @@
 ## 🕹️ PROJECT ARENA
 
 🧠 **SamayNyaya**  
-⚖️ AI system to predict case durations & optimize judicial flow  
+ AI system to predict case durations & optimize judicial flow  
 
 <br>
 
 📈 **Nexfluence**  
-🌐 Trend analyzer using ML + social media scraping  
+ Trend analyzer using ML + social media scraping  
 
 <br>
 
 🏃 **Trail-Run AI Agent**  
-🤖 Personalized recommendations using LLM workflows  
+ Personalized recommendations using LLM workflows  
 
 <br>
 
 🌍 **Skill Verse**  
-🎯 AI-powered skill exchange & recommendation engine  
+ AI-powered skill exchange & recommendation engine  
 
 <br>
 
 🔐 **AI Security Audit Agent**  
-🛡️ Scans code & detects vulnerabilities using AI  
+ Scans code & detects vulnerabilities using AI  
 
 
 <br>
